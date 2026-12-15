@@ -1,0 +1,29 @@
+{
+  "esquema": 1,
+  "generado_utc": "2026-12-15T20:59:58Z",
+  "ultimo_exito_utc": "2026-12-15T20:58:57Z",
+  "fecha_fuente": "2026-12-15",
+  "dias": [
+    {
+      "fecha": "2026-12-14",
+      "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-15",
+      "estado": "ok"
+    }
+  ],
+  "calidad": {
+    "pasados": 98,
+    "avisos": 0,
+    "fallos": 0
+  },
+  "versiones": {
+    "collacion": "0.6.0",
+    "codigo_sha": "d665ca02181faf32cbdd9f75c3a7a09deaa5e6ef"
+  },
+  "oro": {
+    "edicion": "2026-12",
+    "provisional": true
+  }
+}
