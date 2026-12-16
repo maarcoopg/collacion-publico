@@ -1,8 +1,8 @@
 {
   "esquema": 1,
-  "generado_utc": "2026-12-15T20:59:58Z",
-  "ultimo_exito_utc": "2026-12-15T20:58:57Z",
-  "fecha_fuente": "2026-12-15",
+  "generado_utc": "2026-12-16T16:09:33Z",
+  "ultimo_exito_utc": "2026-12-16T16:08:46Z",
+  "fecha_fuente": "2026-12-16",
   "dias": [
     {
       "fecha": "2026-12-14",
@@ -11,11 +11,15 @@
     {
       "fecha": "2026-12-15",
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-16",
+      "estado": "ok"
     }
   ],
   "calidad": {
-    "pasados": 98,
-    "avisos": 0,
+    "pasados": 97,
+    "avisos": 1,
     "fallos": 0
   },
   "versiones": {
