@@ -1,7 +1,7 @@
 {
   "esquema": 1,
-  "generado_utc": "2026-12-24T20:30:05Z",
-  "ultimo_exito_utc": "2026-12-24T20:29:13Z",
+  "generado_utc": "2026-12-25T20:15:19Z",
+  "ultimo_exito_utc": "2026-12-25T20:14:42Z",
   "fecha_fuente": "2026-12-23",
   "dias": [
     {
@@ -47,6 +47,10 @@
     {
       "fecha": "2026-12-24",
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-25",
+      "estado": "sin_cambios"
     }
   ],
   "calidad": {
